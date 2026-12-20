@@ -1,13 +1,13 @@
 {
-  "request_id": "en-mxvdnmykbxskue",
+  "request_id": "en-mxvqir48ot79qo",
   "status": "ready",
-  "video_url": "https://shubhamm45.github.io/chinese-english-reel-renderer/reels/en-mxvdnmykbxskue/reel.mp4",
-  "cover_url": "https://shubhamm45.github.io/chinese-english-reel-renderer/reels/en-mxvdnmykbxskue/cover.jpg",
+  "video_url": "https://shubhamm45.github.io/chinese-english-reel-renderer/reels/en-mxvqir48ot79qo/reel.mp4",
+  "cover_url": "https://shubhamm45.github.io/chinese-english-reel-renderer/reels/en-mxvqir48ot79qo/cover.jpg",
   "design_version": 2,
-  "title": "How's that sound?",
-  "duration_seconds": 24.77,
+  "title": "I'm all out of...",
+  "duration_seconds": 36.0,
   "width": 1080,
   "height": 1920,
-  "created_at": "2026-12-20T05:01:45.717515+00:00",
+  "created_at": "2026-12-20T11:01:43.164204+00:00",
   "test_audio": false
 }
